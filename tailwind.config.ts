@@ -21,6 +21,12 @@ export default {
         'subtle': 'var(--shadow-subtle)',
         'card': 'var(--shadow-card)',
         'glass': 'var(--shadow-glass)',
+        'glow': 'var(--rainbow-glow)',
+      },
+      backgroundImage: {
+        'gradient-rainbow': 'linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(212, 212, 216, 0.85) 50%, rgba(161, 161, 170, 0.7) 100%)',
+        'gradient-subtle': 'radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%)',
+        'gradient-silver': 'linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(212, 212, 216, 0.85) 50%, rgba(161, 161, 170, 0.7) 100%)',
       },
       colors: {
         border: "hsl(var(--border))",

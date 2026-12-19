@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Download, Menu, X, House } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -47,6 +48,7 @@ const Navbar = () => {
 
   const navItems = [
     { name: "Experience", href: "#experience" },
+    { name: "Education", href: "#education" },
     { name: "Projects", href: "#projects" },
     { name: "Skills", href: "#skills" },
     { name: "Certificates", href: "#certificates" },
@@ -58,37 +60,40 @@ const Navbar = () => {
     return (
       <>
         <motion.div
-          className='fixed top-0 left-0 right-0 h-0.5 bg-gradient-rainbow origin-left z-50'
-          style={{ scaleX: 0 }}
+          className='fixed top-0 left-0 right-0 h-0.5 bg-white/40 origin-left z-50'
+          style={{ scaleX: scrollYProgress }}
         />
-        <div className='fixed top-0 left-0 right-0 z-40 flex justify-center pt-4 px-4'>
+        <div className='fixed top-0 left-0 right-0 z-50 flex justify-center pt-3 px-4 pointer-events-none'>
           <motion.nav
-            className='glass rounded-full'
-            style={{ width: "30%", minWidth: 180, padding: "0.65rem 1.25rem" }}
-            initial={{ y: -100, opacity: 0 }}
+            className='glass rounded-full pointer-events-auto shrink-0 shadow-lg'
+            style={{ minWidth: 170, maxWidth: 220, width: "auto", padding: "0.5rem 1.25rem" }}
+            initial={{ y: -50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.5, ease: "easeOut" }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
           >
             <div className='flex items-center justify-between gap-4'>
               {/* Brand */}
-              <a
-                href={`${import.meta.env.BASE_URL}`}
+              <Link
+                to='/'
                 className='font-display text-lg font-bold text-foreground leading-none'
               >
                 DM
-              </a>
+              </Link>
 
               {/* Home button */}
-              <motion.a
-                href={`${import.meta.env.BASE_URL}`}
-                className='flex items-center gap-1.5 px-3 py-1.5 rounded-full glass text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200'
+              <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 transition={{ duration: 0.15 }}
               >
-                <House className='w-3.5 h-3.5' />
-                <span className='hidden sm:inline'>Home</span>
-              </motion.a>
+                <Link
+                  to='/'
+                  className='flex items-center gap-1.5 px-3 py-1.5 rounded-full glass text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200'
+                >
+                  <House className='w-3.5 h-3.5' />
+                  <span className='hidden sm:inline'>Home</span>
+                </Link>
+              </motion.div>
             </div>
           </motion.nav>
         </div>
@@ -108,7 +113,7 @@ const Navbar = () => {
     <>
       {/* Scroll progress indicator */}
       <motion.div
-        className='fixed top-0 left-0 right-0 h-0.5 bg-gradient-rainbow origin-left z-50'
+        className='fixed top-0 left-0 right-0 h-0.5 bg-white/40 origin-left z-50'
         style={{ transform: `translateX(${translateX})` }}
       />
 
@@ -128,7 +133,7 @@ const Navbar = () => {
           <div className='flex items-center justify-between px-4 md:px-6'>
             <a
               href='/'
-              className='font-display text-lg md:text-xl font-bold text-foreground'
+              className='font-display text-lg md:text-xl font-bold text-foreground mr-4 sm:mr-6 shrink-0'
             >
               DM
             </a>
@@ -171,7 +176,7 @@ const Navbar = () => {
                     className='text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative group'
                   >
                     {item.name}
-                    <span className='absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-rainbow group-hover:w-full transition-all duration-200' />
+                    <span className='absolute -bottom-1 left-0 w-0 h-0.5 bg-white/60 group-hover:w-full transition-all duration-200' />
                   </a>
                 ))}
               </div>
@@ -229,7 +234,7 @@ const Navbar = () => {
               key={item.name}
               href={item.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className='text-2xl font-display font-bold text-foreground hover:bg-gradient-rainbow hover:bg-clip-text hover:text-transparent transition-all duration-200'
+              className='text-2xl font-display font-bold text-foreground hover:text-white transition-all duration-200'
               initial={{ opacity: 0, y: 20 }}
               animate={
                 isMobileMenuOpen ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }

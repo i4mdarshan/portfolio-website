@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import SectionHeader from "@/components/ui/section-header";
 import NavIconCard from "../NavIconCard";
+import { ShaderAnimation } from "@/components/ui/shader-animation";
 
 const Connect = () => {
   const ref = useRef(null);
@@ -52,47 +53,34 @@ const Connect = () => {
       className='py-24 md:py-32 relative overflow-hidden'
       ref={ref}
     >
-      {/* Animated background */}
-      <motion.div
-        style={{ y: backgroundY }}
-        className='absolute inset-0 opacity-30'
-      >
-        <motion.div
-          className='absolute top-0 left-0 w-full h-full bg-gradient-rainbow'
-          animate={{
-            backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"],
-          }}
-          transition={{
-            duration: 15,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-          style={{
-            backgroundSize: "200% 200%",
-          }}
-        />
-      </motion.div>
+      {/* WebGL Shader Animation Backdrop (Bookending with Hero) */}
+      <div className='absolute inset-0 z-0 pointer-events-none overflow-hidden opacity-35 sm:opacity-40'>
+        <ShaderAnimation className='w-full h-full' />
+        {/* Soft edge-blending gradients to merge seamlessly into black canvas */}
+        <div className='absolute inset-0 bg-gradient-to-b from-black via-black/40 to-black pointer-events-none' />
+        <div className='absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,rgba(0,0,0,0.8)_100%)] pointer-events-none' />
+      </div>
 
-      <div className='container mx-auto px-6 relative'>
+      <div className='container mx-auto px-6 relative z-10'>
         <motion.div
           style={{ y: titleY, opacity: titleOpacity }}
           className='text-center max-w-4xl mx-auto'
         >
           {/* Main heading */}
           <div className='flex items-center justify-center gap-3 mb-6'>
-            <MessageCircle className='w-6 h-6 md:w-8 md:h-8 text-foreground' />
-            <h2 className='font-display text-4xl md:text-6xl lg:text-7xl font-bold'>
+            <MessageCircle className='w-6 h-6 md:w-8 md:h-8 text-white' />
+            <h2 className='font-display text-4xl md:text-6xl lg:text-7xl font-bold text-white drop-shadow-md'>
               Let's connect
             </h2>
           </div>
-          <p className='text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6'>
+          <p className='text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6 text-white drop-shadow-md'>
             and create{" "}
-            <span className='bg-gradient-rainbow bg-clip-text text-transparent'>
+            <span className='text-white font-semibold'>
               something extraordinary
             </span>
           </p>
 
-          <p className='text-xl md:text-2xl text-muted-foreground mb-12 max-w-2xl mx-auto'>
+          <p className='text-xl md:text-2xl text-zinc-300 mb-12 max-w-2xl mx-auto font-light drop-shadow'>
             Whether you have a project in mind, want to collaborate, or just
             want to chat about tech and creativity—I'd love to hear from you.
           </p>
@@ -121,7 +109,7 @@ const Connect = () => {
           >
             <a
               href='mailto:m.darshan.tech@gmail.com'
-              className='inline-flex items-center gap-3 px-10 py-4 bg-gradient-rainbow text-white font-display font-semibold rounded-full hover:shadow-glow transition-all duration-200 hover:scale-105 text-lg'
+              className='inline-flex items-center gap-3 px-10 py-4 glass text-foreground font-display font-semibold rounded-full hover:bg-white/10 hover:shadow-card transition-all duration-200 hover:scale-105 text-lg border border-white/20'
             >
               Start a Conversation
               <ArrowRight className='w-5 h-5' />

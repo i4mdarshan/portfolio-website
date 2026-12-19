@@ -86,6 +86,18 @@ const allProjects: Project[] = [
   },
   {
     order: 1,
+    title: "AdGuard AI",
+    domain: "AI & ML",
+    tagline: "100% safe AI budget allocation across 500 campaigns",
+    description:
+      "A 3-stage multi-agent media-buying co-pilot that pairs rule-based SQL math with local AI strategy and a zero-trust auditor—blocking $7,669 in risky spend at $0 API cost.",
+    tech: ["Python", "SQLite", "Ollama", "Chart.js"],
+    impact: "500 / 500",
+    impactLabel: "campaigns passed safety checks",
+    href: "/portfolio/adguard-ai",
+  },
+  {
+    order: 2,
     title: "Billing System Architecture",
     domain: "Engineering",
     tagline: "Scalable billing processing millions in transactions",

@@ -188,10 +188,14 @@ const Hobbies = () => {
               style={{
                 width: "100vw",
                 height: "100vh",
-                background: "var(--background)",
+                background: "#000000",
               }}
             >
-              <DomeGallery images={photographyGallery} grayscale={false} />{" "}
+              <DomeGallery
+                images={photographyGallery}
+                grayscale={false}
+                overlayBlurColor='#000000'
+              />{" "}
             </div>
           </div>
           <p className='text-muted-foreground mt-6 text-center italic'>

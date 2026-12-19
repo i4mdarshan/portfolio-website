@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="920" height="265">
+  <rect width="920" height="265" rx="18" fill="#F6F3EC"/>
+  <text x="36" y="40" fill="#1E242B" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="20" font-weight="800">Guardrails in Action: Real Unseen Sample Decisions</text>
+  <text x="36" y="62" fill="#646B73" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13">How the agent dynamically splits or blocks budget when ads breach limits or lack settled data</text>
+
+  <rect x="36" y="84" width="848" height="154" rx="14" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+
+  <!-- Legend -->
+  <circle cx="620" cy="108" r="5" fill="#15803D"/>
+  <text x="632" y="112" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">Safely Invested</text>
+  <circle cx="745" cy="108" r="5" fill="#D97706"/>
+  <text x="757" y="112" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">Blocked / Held Reserve</text>
+
+  <!-- Row 1: Barnes & Noble -->
+  <text x="58" y="142" fill="#1E242B" font-family="-apple-system,sans-serif" font-size="13" font-weight="700">Barnes &amp; Noble ($125)</text>
+  <rect x="250" y="128" width="280" height="18" rx="5" fill="#15803D"/>
+  <text x="545" y="142" fill="#15803D" font-family="-apple-system,sans-serif" font-size="12" font-weight="700">$125 Invested (100%) · $0 Held</text>
+
+  <!-- Row 2: Starbucks -->
+  <text x="58" y="176" fill="#1E242B" font-family="-apple-system,sans-serif" font-size="13" font-weight="700">Starbucks ($180)</text>
+  <rect x="250" y="162" width="368" height="18" rx="5" fill="#15803D"/>
+  <rect x="618" y="162" width="34" height="18" rx="5" fill="#D97706"/>
+  <text x="665" y="176" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12" font-weight="700">$165 Invested · $15 Held</text>
+
+  <!-- Row 3: Target -->
+  <text x="58" y="210" fill="#1E242B" font-family="-apple-system,sans-serif" font-size="13" font-weight="700">Target ($185)</text>
+  <rect x="250" y="196" width="163" height="18" rx="5" fill="#15803D"/>
+  <rect x="413" y="196" width="250" height="18" rx="5" fill="#D97706"/>
+  <text x="676" y="210" fill="#B45309" font-family="-apple-system,sans-serif" font-size="12" font-weight="700">$73 Invested · $112 Blocked</text>
+</svg>

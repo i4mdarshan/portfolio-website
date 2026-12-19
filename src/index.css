@@ -49,20 +49,16 @@ All colors MUST be HSL.
     --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.5);
     --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
     
-    /* Mesh gradient shadows for hover effects with rainbow */
-    --mesh-shadow: 0 0 80px -15px rgba(147, 51, 234, 0.4),
-                   0 0 60px -15px rgba(59, 130, 246, 0.3),
-                   0 20px 40px -20px rgba(236, 72, 153, 0.3),
-                   inset 0 1px 2px rgba(255, 255, 255, 0.15);
+    /* Glass hover effects & subtle monochromatic depth */
+    --mesh-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6),
+                   0 0 40px -10px rgba(255, 255, 255, 0.08),
+                   inset 0 1px 2px rgba(255, 255, 255, 0.18);
     --mesh-border: linear-gradient(135deg, 
-                   rgba(147, 51, 234, 0.4) 0%,
-                   rgba(59, 130, 246, 0.4) 25%,
-                   rgba(236, 72, 153, 0.4) 50%,
-                   rgba(251, 191, 36, 0.4) 75%,
-                   rgba(147, 51, 234, 0.4) 100%);
-    --rainbow-glow: 0 0 30px rgba(147, 51, 234, 0.5),
-                    0 0 60px rgba(59, 130, 246, 0.3),
-                    0 0 90px rgba(236, 72, 153, 0.2);
+                   rgba(255, 255, 255, 0.3) 0%,
+                   rgba(255, 255, 255, 0.08) 50%,
+                   rgba(255, 255, 255, 0.2) 100%);
+    --rainbow-glow: 0 0 30px rgba(255, 255, 255, 0.12),
+                    0 0 60px rgba(255, 255, 255, 0.05);
 
     --primary-button: rgb(251, 251, 251);
   }
@@ -70,10 +66,6 @@ All colors MUST be HSL.
 
 /* Smooth scroll with easing */
 html {
-  scroll-behavior: smooth;
-}
-
-* {
   scroll-behavior: smooth;
 }
 
@@ -109,6 +101,25 @@ html {
   mask-composite: exclude;
   opacity: 0;
   transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+/* Hide scrollbar completely utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+/* Ensure horizontal scrollbars on auto containers are hidden by default unless styled */
+::-webkit-scrollbar:horizontal {
+  height: 0px !important;
+  display: none !important;
 }
 
 .glass:hover {
@@ -205,12 +216,12 @@ main.sphere-main {
 }
 
 .overlay {
-  background-image: radial-gradient(rgba(235, 235, 235, 0) 65%, var(--overlay-blur-color, #060010) 100%);
+  background-image: radial-gradient(rgba(235, 235, 235, 0) 65%, var(--overlay-blur-color, #000000) 100%);
 }
 
 .overlay--blur {
-  -webkit-mask-image: radial-gradient(rgba(235, 235, 235, 0) 70%, var(--overlay-blur-color, #060010) 90%);
-  mask-image: radial-gradient(rgba(235, 235, 235, 0) 70%, var(--overlay-blur-color, #060010) 90%);
+  -webkit-mask-image: radial-gradient(rgba(235, 235, 235, 0) 70%, var(--overlay-blur-color, #000000) 90%);
+  mask-image: radial-gradient(rgba(235, 235, 235, 0) 70%, var(--overlay-blur-color, #000000) 90%);
   backdrop-filter: blur(3px);
 }
 
@@ -332,7 +343,7 @@ main.sphere-main {
   height: 120px;
   z-index: 5;
   pointer-events: none;
-  background: linear-gradient(to bottom, transparent, var(--overlay-blur-color, #060010));
+  background: linear-gradient(to bottom, transparent, var(--overlay-blur-color, #000000));
 }
 
 .edge-fade--top {

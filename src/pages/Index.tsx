@@ -3,6 +3,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import Experience from "@/components/sections/Experience";
+import Education from "@/components/sections/Education";
 import Projects from "@/components/sections/Projects";
 import Skills from "@/components/sections/Skills";
 import Certificates from "@/components/sections/Certificates";
@@ -39,13 +40,14 @@ const Index = () => {
     <>
       {/* {isLoading && <Loader onComplete={() => setIsLoading(false)} />} */}
 
-      <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+      <div className="min-h-screen bg-background text-foreground overflow-x-clip">
         <Navbar />
 
 
         <main>
           <Hero />
           <Experience />
+          <Education />
           
           {/* Skills Marquee Banner */}
           <div className="relative z-10 w-full">

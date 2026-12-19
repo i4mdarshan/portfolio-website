@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260">
+  <rect width="920" height="260" rx="18" fill="#F6F3EC"/>
+  <text x="36" y="42" fill="#1E242B" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="20" font-weight="800">Portfolio Impact &amp; Cost Efficiency (500 Scored Campaigns)</text>
+  <text x="36" y="64" fill="#646B73" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13">Evaluated across 30 client brands using local open-source inference (qwen2.5:3b)</text>
+
+  <!-- Card 1 -->
+  <rect x="36" y="86" width="202" height="138" rx="14" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="54" y="114" fill="#646B73" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">GUARDRAIL COMPLIANCE</text>
+  <text x="54" y="156" fill="#15803D" font-family="-apple-system,sans-serif" font-size="32" font-weight="800">500 / 500</text>
+  <text x="54" y="182" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">100% pass rate on</text>
+  <text x="54" y="199" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">caps, cutoffs &amp; citations</text>
+
+  <!-- Card 2 -->
+  <rect x="252" y="86" width="202" height="138" rx="14" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="270" y="114" fill="#646B73" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">SAFELY INVESTED</text>
+  <text x="270" y="156" fill="#0F766E" font-family="-apple-system,sans-serif" font-size="32" font-weight="800">$62,467</text>
+  <text x="270" y="182" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">89.1% of $70,136 total</text>
+  <text x="270" y="199" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">allocated to top winners</text>
+
+  <!-- Card 3 -->
+  <rect x="468" y="86" width="202" height="138" rx="14" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="486" y="114" fill="#646B73" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">UNSAFE SPEND BLOCKED</text>
+  <text x="486" y="156" fill="#B45309" font-family="-apple-system,sans-serif" font-size="32" font-weight="800">$7,669</text>
+  <text x="486" y="182" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">10.9% held in reserve</text>
+  <text x="486" y="199" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">from failing/pending ads</text>
+
+  <!-- Card 4 -->
+  <rect x="684" y="86" width="200" height="138" rx="14" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="702" y="114" fill="#646B73" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">INFERENCE COST</text>
+  <text x="702" y="156" fill="#4338CA" font-family="-apple-system,sans-serif" font-size="32" font-weight="800">$0.00</text>
+  <text x="702" y="182" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">960,518 total tokens</text>
+  <text x="702" y="199" fill="#646B73" font-family="-apple-system,sans-serif" font-size="12">(1,921 avg/case, local AI)</text>
+</svg>

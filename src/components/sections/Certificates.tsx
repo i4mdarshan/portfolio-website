@@ -104,11 +104,11 @@ const Certificates = () => {
                   transition={{ duration: 0.2 }}
                   className='relative p-6 rounded-2xl glass group cursor-pointer'
                 >
-                  <div className='absolute inset-0 rounded-2xl bg-gradient-rainbow opacity-0 group-hover:opacity-10 transition-opacity duration-200' />
+                  <div className='absolute inset-0 rounded-2xl bg-white/5 opacity-0 group-hover:opacity-10 transition-opacity duration-200' />
 
                   <div className='relative'>
                     <div className='flex items-start justify-between mb-4'>
-                      <div className='w-12 h-12 rounded-xl bg-gradient-rainbow flex items-center justify-center group-hover:shadow-glow transition-all duration-200'>
+                      <div className='w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center text-white'>
                         <cert.icon className='w-6 h-6 text-white' />
                       </div>
                       <span className='px-3 py-1 text-xs font-medium rounded-full glass'>
@@ -127,7 +127,7 @@ const Certificates = () => {
                     </p>
 
                     {/* Decorative corner accent */}
-                    <div className='absolute bottom-0 right-0 w-24 h-24 bg-gradient-rainbow opacity-5 rounded-tl-full' />
+                    <div className='absolute bottom-0 right-0 w-24 h-24 bg-white/5 rounded-tl-full' />
                   </div>
                 </motion.div>
               );
@@ -167,7 +167,7 @@ const Certificates = () => {
                 style={{ opacity: statOpacity }}
                 className='text-center'
               >
-                <div className='text-3xl md:text-4xl font-bold bg-gradient-rainbow bg-clip-text text-transparent mb-2'>
+                <div className='text-3xl md:text-4xl font-bold text-foreground mb-2'>
                   {stat.value}
                 </div>
                 <div className='text-sm text-muted-foreground'>

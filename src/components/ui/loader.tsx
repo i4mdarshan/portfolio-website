@@ -45,7 +45,7 @@ const Loader = ({ onComplete }: LoaderProps) => {
         <div className="w-64 md:w-96 mx-auto">
           <div className="h-1 bg-muted rounded-full overflow-hidden">
             <motion.div
-              className="h-full bg-gradient-rainbow"
+              className="h-full bg-white"
               initial={{ width: "0%" }}
               animate={{ width: `${progress}%` }}
               transition={{ duration: 0.1 }}

@@ -6,7 +6,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import DataViz from "./pages/DataViz";
+import AdGuardAI from "./pages/AdGuardAI";
 import ProjectDetailsPage from "./pages/ProjectDetailsPage";
+import ComponentsPage from "./pages/ComponentsPage";
 
 const queryClient = new QueryClient();
 
@@ -19,7 +21,9 @@ const App = () => (
         <Routes>
           <Route path='/' element={<Index />} />
           <Route path='/data-viz' element={<DataViz />} />
+          <Route path='/adguard-ai' element={<AdGuardAI />} />
           <Route path='/project-details' element={<ProjectDetailsPage />} />
+          <Route path='/components' element={<ComponentsPage />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </BrowserRouter>

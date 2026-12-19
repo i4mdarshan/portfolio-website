@@ -99,7 +99,7 @@ const Skills = () => {
                     <div className='flex items-center gap-2'>
                       <div className='w-24 h-1.5 bg-muted rounded-full overflow-hidden'>
                         <div
-                          className='h-full bg-gradient-rainbow'
+                          className='h-full bg-white/70'
                           style={{ width: `${skill.level}%` }}
                         />
                       </div>
@@ -125,7 +125,7 @@ const Skills = () => {
           {["Frontend", "Backend", "Cloud", "ML/AI", "DevOps", "Database"].map(
             (cat) => (
               <div key={cat} className='flex items-center gap-2'>
-                <div className='w-2 h-2 rounded-full bg-gradient-rainbow' />
+                <div className='w-2 h-2 rounded-full bg-white/60' />
                 <span className='text-sm text-muted-foreground'>{cat}</span>
               </div>
             ),
